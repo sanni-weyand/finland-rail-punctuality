@@ -221,3 +221,39 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Secrets and local config
+.env
+*.tfvars
+!example.tfvars
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Data (never commit raw or local database files)
+data/
+*.duckdb
+*.duckdb.wal
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Dagster
+.dagster/
+dagster_home/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
